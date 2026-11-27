@@ -17,16 +17,12 @@ main{
     height: 100vh;
 }
 
-.section1{
-
-}
-
 .card{
 
     max-width: 40vw;
     max-height:30vh;
     margin: auto;
-    box-shadow: 1px 1px 200px rgb(255, 225, 134);
+    /* box-shadow: 1px 1px 200px rgb(255, 225, 134); */
     border-radius: 0px 0px 10px 10px;
 }
 
@@ -37,4 +33,19 @@ main{
     color: green;
     text-shadow: 1px 2px wheat;
     
+}
+
+.btn {
+    width: 60px;
+    height: 80px;
+    cursor: pointer;
+    margin: auto;
+    margin-left: 10%;
+    background-color: salmon;
+    border: none;
+    border-radius: 50px;
+}
+
+.btn:hover{
+    color: wheat;
 }
