@@ -1,0 +1,40 @@
+/* fonts */
+@font-face{
+    font-family:pixelFont;
+    src: url('./fonts/Pixelify_Sans/PixelifySans-VariableFont_wght.ttf');
+    
+}
+
+
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main{
+    background-color: rgb(34,34,35);
+    height: 100vh;
+}
+
+.section1{
+
+}
+
+.card{
+
+    max-width: 40vw;
+    max-height:30vh;
+    margin: auto;
+    box-shadow: 1px 1px 200px rgb(255, 225, 134);
+    border-radius: 0px 0px 10px 10px;
+}
+
+.helloText{
+    font-family: pixelFont;
+    font-size: 5rem;
+    text-align: center;
+    color: green;
+    text-shadow: 1px 2px wheat;
+    
+}
