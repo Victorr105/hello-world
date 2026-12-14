@@ -49,3 +49,21 @@ main{
 .btn:hover{
     color: wheat;
 }
+
+
+.card{
+
+box-shadow:1px 1px 200px rgb(231, 212, 105);
+border-bottom: 1px solid gold;
+
+}
+.dark-mode{
+    box-shadow: none;
+    border-bottom: none;
+}
+
+.light-mode{
+
+box-shadow:1px 1px 200px rgb(231, 212, 105);
+border-bottom: 1px solid gold;
+}
